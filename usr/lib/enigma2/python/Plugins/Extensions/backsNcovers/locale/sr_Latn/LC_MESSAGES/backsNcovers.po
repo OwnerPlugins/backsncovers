@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-05-27 18:27+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Language sr-Latn\n"
-"Language: sr-Latn\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-05-27 18:27+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Language sr-Latn\nLanguage: sr-Latn\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "... not saved!"
 msgstr "... није сачувано!"
@@ -58,22 +50,22 @@ msgid "Language:"
 msgstr "Језик:"
 
 msgid "Loading %s for %s"
-msgstr "Учитавање %с за %с"
+msgstr "Учитавање %s за %s"
 
 msgid "Network error: cannot reach TMDb"
 msgstr "Мрежна грешка: није могуће приступити ТМДб-у"
 
 msgid "No movie results, %s for %s"
-msgstr "Нема резултата филмова, %с за %с"
+msgstr "Нема резултата филмова, %s за %s"
 
 msgid "No results found for %s!"
-msgstr "Нису пронађени резултати за %с!"
+msgstr "Нису пронађени резултати за %s!"
 
 msgid "No results, %s for %s"
-msgstr "Нема резултата, %с за %с"
+msgstr "Нема резултата, %s за %s"
 
 msgid "No series results, %s for %s"
-msgstr "Нема резултата серије, %с за %с"
+msgstr "Нема резултата серије, %s за %s"
 
 msgid "Picture resolution:"
 msgstr "Резолуција слике:"
@@ -100,19 +92,19 @@ msgid "TMDb does not respond, try again later!"
 msgstr "ТМДб не одговара, покушајте поново касније!"
 
 msgid "TMDb movie results, %s %s for %s"
-msgstr "Резултати ТМДб филмова, %с %с за %с"
+msgstr "Резултати ТМДб филмова, %s %s за %s"
 
 msgid "TMDb result, %s"
-msgstr "ТМДб резултат, %с"
+msgstr "ТМДб резултат, %s"
 
 msgid "TMDb search"
 msgstr "ТМДб претрага"
 
 msgid "TMDb search, %s for %s"
-msgstr "ТМДб претрага, %с за %с"
+msgstr "ТМДб претрага, %s за %s"
 
 msgid "TMDb series results, %s %s for %s"
-msgstr "Резултати ТМДб серије, %с %с за %с"
+msgstr "Резултати ТМДб серије, %s %s за %s"
 
 msgid "backsNcovers"
 msgstr "бацксНцоверс"

@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-05-27 18:33+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Tatar\n"
-"Language: tt\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-05-27 18:33+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Tatar\nLanguage: tt\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "... not saved!"
 msgstr "... сакланмаган!"
@@ -58,22 +50,22 @@ msgid "Language:"
 msgstr "Тел:"
 
 msgid "Loading %s for %s"
-msgstr "% S өчен% s йөкләү"
+msgstr "%s өчен%s йөкләү"
 
 msgid "Network error: cannot reach TMDb"
 msgstr "Челтәр хата: TMDb барып җитә алмый"
 
 msgid "No movie results, %s for %s"
-msgstr "Кино нәтиҗәләре юк,% s өчен% s"
+msgstr "Кино нәтиҗәләре юк,%s өчен%s"
 
 msgid "No results found for %s!"
-msgstr "% S өчен нәтиҗәләр табылмады!"
+msgstr "%s өчен нәтиҗәләр табылмады!"
 
 msgid "No results, %s for %s"
-msgstr "Нәтиҗә юк,% s өчен% s"
+msgstr "Нәтиҗә юк,%s өчен%s"
 
 msgid "No series results, %s for %s"
-msgstr "Серия нәтиҗәләре юк,% s өчен% s"
+msgstr "Серия нәтиҗәләре юк,%s өчен%s"
 
 msgid "Picture resolution:"
 msgstr "Рәсем резолюциясе:"
@@ -100,19 +92,19 @@ msgid "TMDb does not respond, try again later!"
 msgstr "TMDb җавап бирми, соңрак кабатлап карагыз!"
 
 msgid "TMDb movie results, %s %s for %s"
-msgstr "TMDb кино нәтиҗәләре,% s өчен% s% s"
+msgstr "TMDb кино нәтиҗәләре,%s өчен%s%s"
 
 msgid "TMDb result, %s"
-msgstr "TMDb нәтиҗәсе,% s"
+msgstr "TMDb нәтиҗәсе,%s"
 
 msgid "TMDb search"
 msgstr "TMDb эзләү"
 
 msgid "TMDb search, %s for %s"
-msgstr "TMDb эзләү,% s өчен% s"
+msgstr "TMDb эзләү,%s өчен%s"
 
 msgid "TMDb series results, %s %s for %s"
-msgstr "TMDb сериясе нәтиҗәләре,% s өчен% s% s"
+msgstr "TMDb сериясе нәтиҗәләре,%s өчен%s%s"
 
 msgid "backsNcovers"
 msgstr "backәр сүзнең"

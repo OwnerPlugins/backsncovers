@@ -1,14 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-05-27 18:19+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Dutch <vertaling@vrijschrift.org>\n"
-"Language: nl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-05-27 18:19+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Dutch <vertaling@vrijschrift.org>\nLanguage: nl\nPlural-Forms: nplurals=2; plural=(n != 1);\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "... not saved!"
 msgstr "... niet gered!"
@@ -32,7 +23,7 @@ msgid "Error: {0}"
 msgstr "Fout: {0}"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "FileBot Schema:"
 msgstr "FileBot-schema:"
@@ -89,7 +80,7 @@ msgid "Search for:"
 msgstr "Zoeken naar:"
 
 msgid "Setup"
-msgstr "Installatie"
+msgstr "Instellingen"
 
 msgid "Show Backdrops or Covers"
 msgstr "Laat achtergronden of omslagen zien"

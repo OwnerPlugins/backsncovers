@@ -1,19 +1,5 @@
-#, fuzzy
 msgid ""
-msgstr ""
-"Project-Id-Version: backsNcovers\n"
-"POT-Creation-Date: 2025-05-15 14:08+0200\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: lululla\n"
-"Language: it\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=iso-8859-1\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.6\n"
-"X-Poedit-Basepath: ../../..\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-SearchPath-0: backsNcovers.py\n"
+msgstr "Project-Id-Version: backsNcovers\nPOT-Creation-Date: 2025-05-15 14:08+0200\nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: lululla\nLanguage: it\nX-Generator: Poedit 3.6\nX-Poedit-Basepath: ../../..\nX-Poedit-SourceCharset: UTF-8\nX-Poedit-SearchPath-0: backsNcovers.py\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "... not saved!"
 msgstr "...non salvato!"
@@ -25,7 +11,7 @@ msgid "Backdrops"
 msgstr "Fondali"
 
 msgid "BacksNcovers"
-msgstr "SchienaliNcopertine"
+msgstr "BacksNcovers"
 
 msgid "Close after selection:"
 msgstr "Chiudi dopo la selezione:"
@@ -37,7 +23,7 @@ msgid "Error: {0}"
 msgstr "Errore: {0}"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "FileBot Schema:"
 msgstr "Schema FileBot:"
@@ -94,7 +80,7 @@ msgid "Search for:"
 msgstr "Cercare:"
 
 msgid "Setup"
-msgstr "Impostare"
+msgstr "Impostazioni"
 
 msgid "Show Backdrops or Covers"
 msgstr "Mostra sfondi o copertine"
@@ -121,7 +107,7 @@ msgid "TMDb series results, %s %s for %s"
 msgstr "Risultati della serie TMDb, %s %s per %s"
 
 msgid "backsNcovers"
-msgstr "dorsiNcopertine"
+msgstr "backsNcovers"
 
 msgid "virtual folder not possible!"
 msgstr "cartella virtuale non possibile!"

@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-05-27 18:31+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Turkmen\n"
-"Language: tk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-05-27 18:31+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Turkmen\nLanguage: tk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "... not saved!"
 msgstr "... halas edilmedi!"
@@ -58,22 +50,22 @@ msgid "Language:"
 msgstr "Dil:"
 
 msgid "Loading %s for %s"
-msgstr "% S üçin% s ýüklemek"
+msgstr "%s üçin%s ýüklemek"
 
 msgid "Network error: cannot reach TMDb"
 msgstr "Tor ýalňyşlygy: TMDb-e baryp bilmeýär"
 
 msgid "No movie results, %s for %s"
-msgstr "Filmiň netijesi ýok,% s üçin% s"
+msgstr "Filmiň netijesi ýok,%s üçin%s"
 
 msgid "No results found for %s!"
-msgstr "% S üçin netije tapylmady!"
+msgstr "%s üçin netije tapylmady!"
 
 msgid "No results, %s for %s"
-msgstr "Netije ýok,% s üçin% s"
+msgstr "Netije ýok,%s üçin%s"
 
 msgid "No series results, %s for %s"
-msgstr "Hiç hili seriýa netijesi ýok,% s üçin% s"
+msgstr "Hiç hili seriýa netijesi ýok,%s üçin%s"
 
 msgid "Picture resolution:"
 msgstr "Suratyň ölçegi:"
@@ -100,19 +92,19 @@ msgid "TMDb does not respond, try again later!"
 msgstr "TMDb jogap berenok, soňrak synanyşyň!"
 
 msgid "TMDb movie results, %s %s for %s"
-msgstr "TMDb filminiň netijeleri,% s üçin% s% s"
+msgstr "TMDb filminiň netijeleri,%s üçin%s%s"
 
 msgid "TMDb result, %s"
-msgstr "TMDb netijesi,% s"
+msgstr "TMDb netijesi,%s"
 
 msgid "TMDb search"
 msgstr "TMDb gözlegi"
 
 msgid "TMDb search, %s for %s"
-msgstr "TMDb gözlegi,% s üçin% s"
+msgstr "TMDb gözlegi,%s üçin%s"
 
 msgid "TMDb series results, %s %s for %s"
-msgstr "TMDb seriýasynyň netijeleri,% s üçin% s% s"
+msgstr "TMDb seriýasynyň netijeleri,%s üçin%s%s"
 
 msgid "backsNcovers"
 msgstr "Yzyna"
